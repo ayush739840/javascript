@@ -1,0 +1,15 @@
+*{
+    text-align: center;
+
+}
+
+#div{
+     margin: 0 auto ;;
+    height: 400px;
+    width: 800px;
+    border: 2px solid black;
+      
+}
+button{
+    margin: 10px auto;
+}
